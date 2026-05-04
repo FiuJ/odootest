@@ -1,0 +1,14 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Odoo
+*.log
+.odoo/
+
+# Docker volumes
+odoo-web-data/
+odoo-db-data/
+EOF
